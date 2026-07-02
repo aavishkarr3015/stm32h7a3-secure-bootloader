@@ -1,0 +1,19 @@
+# --- Firmware signing keys: NEVER commit the private key ---------------------
+keys/
+*.pem
+
+# Build output
+Debug/
+Release/
+*.o
+*.elf
+*.bin
+*.map
+*.list
+
+# Python
+__pycache__/
+*.pyc
+
+# STM32CubeIDE workspace metadata (local IDE state, not project config)
+.metadata/
